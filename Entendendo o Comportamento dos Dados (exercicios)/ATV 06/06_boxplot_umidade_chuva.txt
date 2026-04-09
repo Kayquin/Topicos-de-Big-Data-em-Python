@@ -1,0 +1,270 @@
+==========================================================================================
+ANÁLISE DE BOX-PLOT: UMIDADE9 POR CHUVA HOJE
+Desafio em Sala - Identificação de Outliers e Estatísticas de Caixa
+==========================================================================================
+
+GRUPO: ChuvaHoje = Yes
+------------------------------------------------------------------------------------------
+
+INFORMAÇÕES GERAIS:
+  • Quantidade de registros: 31,421 observações
+  • Valor mínimo: 1.00%
+  • Valor máximo: 100.00%
+
+==========================================================================================
+2. QUARTIS E MEDIDAS DO BOX-PLOT:
+==========================================================================================
+
+  │
+  │  ┌─────────────────────────────────────────┐
+  │  │   BOX (CAIXA)                           │
+  │  │   Contém 50% dos dados centrais         │
+  │  │   (do Q1 ao Q3)                         │
+  │  │                                         │
+  │  │ Q1 ┃ ┌─────────────────────┐ Q3        │
+  │  │    ┃ │      Q2 (MEDIANA)   │            │
+  │  │    ┃ │      Linha interna  │            │
+  ├──┃─┬──┼─┤                     ├─┬──┃────────┤ WHISKERS
+  │ OUTLIERS│ WHISKER┬─────────────┬ WHISKER │ OUTLIERS│
+  │ ABAIXO  │INFERIOR│    50%      │ SUPERIOR│ ACIMA   │
+  └─────────────────────────────────────────┘
+
+QUARTIL 1 (Q1) - 25º Percentil:
+  Valor: 72.00%
+  Significado: 25% dos dados estão abaixo deste valor
+               75% dos dados estão acima deste valor
+
+QUARTIL 2 (Q2) - MEDIANA - 50º Percentil:
+  Valor: 84.00%
+  Significado: Este é o valor CENTRAL dos dados
+               50% dos dados estão abaixo e 50% acima
+
+QUARTIL 3 (Q3) - 75º Percentil:
+  Valor: 93.00%
+  Significado: 75% dos dados estão abaixo deste valor
+               25% dos dados estão acima deste valor
+
+INTERVALO INTERQUARTIL (IQR):
+  Cálculo: IQR = Q3 - Q1
+  Valor: 21.00%
+  Significado: Amplitude da caixa (box)
+               Representa a dispersão dos 50% centrais dos dados
+               Dados muito dispersos
+
+WHISKER INFERIOR (Limite inferior da caixa com bigode):
+  Cálculo: Whisker Inf = Q1 - 1.5 × IQR
+  Valor: 40.50%
+  Significado: Limite para detectar outliers ABAIXO
+               Valores < 40.50% são considerados outliers
+
+WHISKER SUPERIOR (Limite superior da caixa com bigode):
+  Cálculo: Whisker Sup = Q3 + 1.5 × IQR
+  Valor: 124.50%
+  Significado: Limite para detectar outliers ACIMA
+               Valores > 124.50% são considerados outliers
+
+==========================================================================================
+3. OUTLIERS ACIMA (Acima do Whisker Superior):
+==========================================================================================
+
+Quantidade de Outliers Acima: 0 registros
+Percentual do total: 0.00%
+Intervalo de valores: Nenhum valor acima
+
+==========================================================================================
+4. MÉDIA DOS OUTLIERS ACIMA:
+==========================================================================================
+
+Média Aritmética: 0.00%
+Significado: Valor médio dos 0 registros que ultrapassam
+             o whisker superior (124.50%)
+             Estes representam casos excecionalmente ALTOS de umidade
+
+==========================================================================================
+5. OUTLIERS ABAIXO (Abaixo do Whisker Inferior):
+==========================================================================================
+
+Quantidade de Outliers Abaixo: 176 registros
+Percentual do total: 0.56%
+Intervalo de valores: 1.00% a 40.00%
+
+==========================================================================================
+6. MÉDIA DOS OUTLIERS ABAIXO:
+==========================================================================================
+
+Média Aritmética: 33.38%
+Significado: Valor médio dos 176 registros que ficam abaixo
+             do whisker inferior (40.50%)
+             Estes representam casos excecionalmente BAIXOS de umidade
+
+
+==========================================================================================
+RESUMO ESTATÍSTICO COMPLETO:
+==========================================================================================
+
+Medida                              Valor                Descrição                          
+------------------------------------------------------------------------------------------
+Q1 (1º Quartil)                     72.00               % 25% dos dados abaixo               
+Q2 (Mediana)                        84.00               % Valor central (50%)                
+Q3 (3º Quartil)                     93.00               % 75% dos dados abaixo               
+IQR (Intervalo Interquartil)        21.00               % Amplitude da caixa                 
+Whisker Inferior                    40.50               % Limite para outliers               
+Whisker Superior                    124.50              % Limite para outliers               
+Outliers Acima                      0                    Registros excecionalmente altos    
+Média Outliers Acima                0.00                % Valor médio dos altos              
+Outliers Abaixo                     176                  Registros excecionalmente baixos   
+Média Outliers Abaixo               33.38               % Valor médio dos baixos             
+
+==========================================================================================
+
+GRUPO: ChuvaHoje = No
+------------------------------------------------------------------------------------------
+
+INFORMAÇÕES GERAIS:
+  • Quantidade de registros: 109,224 observações
+  • Valor mínimo: 0.00%
+  • Valor máximo: 100.00%
+
+==========================================================================================
+2. QUARTIS E MEDIDAS DO BOX-PLOT:
+==========================================================================================
+
+  │
+  │  ┌─────────────────────────────────────────┐
+  │  │   BOX (CAIXA)                           │
+  │  │   Contém 50% dos dados centrais         │
+  │  │   (do Q1 ao Q3)                         │
+  │  │                                         │
+  │  │ Q1 ┃ ┌─────────────────────┐ Q3        │
+  │  │    ┃ │      Q2 (MEDIANA)   │            │
+  │  │    ┃ │      Linha interna  │            │
+  ├──┃─┬──┼─┤                     ├─┬──┃────────┤ WHISKERS
+  │ OUTLIERS│ WHISKER┬─────────────┬ WHISKER │ OUTLIERS│
+  │ ABAIXO  │INFERIOR│    50%      │ SUPERIOR│ ACIMA   │
+  └─────────────────────────────────────────┘
+
+QUARTIL 1 (Q1) - 25º Percentil:
+  Valor: 54.00%
+  Significado: 25% dos dados estão abaixo deste valor
+               75% dos dados estão acima deste valor
+
+QUARTIL 2 (Q2) - MEDIANA - 50º Percentil:
+  Valor: 66.00%
+  Significado: Este é o valor CENTRAL dos dados
+               50% dos dados estão abaixo e 50% acima
+
+QUARTIL 3 (Q3) - 75º Percentil:
+  Valor: 78.00%
+  Significado: 75% dos dados estão abaixo deste valor
+               25% dos dados estão acima deste valor
+
+INTERVALO INTERQUARTIL (IQR):
+  Cálculo: IQR = Q3 - Q1
+  Valor: 24.00%
+  Significado: Amplitude da caixa (box)
+               Representa a dispersão dos 50% centrais dos dados
+               Dados muito dispersos
+
+WHISKER INFERIOR (Limite inferior da caixa com bigode):
+  Cálculo: Whisker Inf = Q1 - 1.5 × IQR
+  Valor: 18.00%
+  Significado: Limite para detectar outliers ABAIXO
+               Valores < 18.00% são considerados outliers
+
+WHISKER SUPERIOR (Limite superior da caixa com bigode):
+  Cálculo: Whisker Sup = Q3 + 1.5 × IQR
+  Valor: 114.00%
+  Significado: Limite para detectar outliers ACIMA
+               Valores > 114.00% são considerados outliers
+
+==========================================================================================
+3. OUTLIERS ACIMA (Acima do Whisker Superior):
+==========================================================================================
+
+Quantidade de Outliers Acima: 0 registros
+Percentual do total: 0.00%
+Intervalo de valores: Nenhum valor acima
+
+==========================================================================================
+4. MÉDIA DOS OUTLIERS ACIMA:
+==========================================================================================
+
+Média Aritmética: 0.00%
+Significado: Valor médio dos 0 registros que ultrapassam
+             o whisker superior (114.00%)
+             Estes representam casos excecionalmente ALTOS de umidade
+
+==========================================================================================
+5. OUTLIERS ABAIXO (Abaixo do Whisker Inferior):
+==========================================================================================
+
+Quantidade de Outliers Abaixo: 1,411 registros
+Percentual do total: 1.29%
+Intervalo de valores: 0.00% a 17.00%
+
+==========================================================================================
+6. MÉDIA DOS OUTLIERS ABAIXO:
+==========================================================================================
+
+Média Aritmética: 12.72%
+Significado: Valor médio dos 1,411 registros que ficam abaixo
+             do whisker inferior (18.00%)
+             Estes representam casos excecionalmente BAIXOS de umidade
+
+
+==========================================================================================
+RESUMO ESTATÍSTICO COMPLETO:
+==========================================================================================
+
+Medida                              Valor                Descrição                          
+------------------------------------------------------------------------------------------
+Q1 (1º Quartil)                     54.00               % 25% dos dados abaixo               
+Q2 (Mediana)                        66.00               % Valor central (50%)                
+Q3 (3º Quartil)                     78.00               % 75% dos dados abaixo               
+IQR (Intervalo Interquartil)        24.00               % Amplitude da caixa                 
+Whisker Inferior                    18.00               % Limite para outliers               
+Whisker Superior                    114.00              % Limite para outliers               
+Outliers Acima                      0                    Registros excecionalmente altos    
+Média Outliers Acima                0.00                % Valor médio dos altos              
+Outliers Abaixo                     1,411                Registros excecionalmente baixos   
+Média Outliers Abaixo               12.72               % Valor médio dos baixos             
+
+==========================================================================================
+
+==========================================================================================
+ANÁLISE COMPARATIVA: DIAS COM CHUVA vs DIAS SEM CHUVA
+==========================================================================================
+
+COMPARAÇÃO DE QUARTIS:
+Medida                    Com Chuva (Yes)           Sem Chuva (No)            Diferença      
+------------------------------------------------------------------------------------------
+Q1                        72.00                     54.00                     18.00          
+Q2 (Mediana)              84.00                     66.00                     18.00          
+Q3                        93.00                     78.00                     15.00          
+IQR                       21.00                     24.00                     -3.00          
+
+COMPARAÇÃO DE OUTLIERS:
+Medida                              Com Chuva                 Sem Chuva                
+------------------------------------------------------------------------------------------
+Outliers Acima                      0                         0                        
+% de Outliers Acima                 0.00                     % 0.00                     %
+Outliers Abaixo                     176                       1,411                    
+% de Outliers Abaixo                0.56                     % 1.29                     %
+
+INTERPRETAÇÕES:
+
+🔍 DIFERENÇA SIGNIFICATIVA NA MEDIANA:
+   Dias COM chuva têm mediana de 84.00%
+   Dias SEM chuva têm mediana de 66.00%
+   Diferença: 18.00%
+   Conclusão: Chuva está associada a MAIOR umidade
+
+📊 PADRÃO DE DISPERSÃO:
+   Com chuva tem dados mais concentrados (IQR menor)
+   Diferença: 3.00%
+
+⚠️ PADRÃO DE OUTLIERS:
+   Com chuva: 176 outliers total (0.56%)
+   Sem chuva: 1,411 outliers total (1.29%)
+   Dias sem chuva têm MAIS casos extremos
+

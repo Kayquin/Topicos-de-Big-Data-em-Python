@@ -1,0 +1,115 @@
+================================================================================
+ESTATÍSTICA DE VARIÁVEIS CATEGÓRICAS
+Investigação: Será que chover hoje indica chuva amanhã?
+================================================================================
+
+PARTE 1 – EXPLORANDO AS VARIÁVEIS
+--------------------------------------------------------------------------------
+
+1. QUE TIPO DE DADO ESSAS COLUNAS REPRESENTAM?
+
+   RESPOSTA:
+   • Tipo de dado: VARIÁVEIS CATEGÓRICAS (NOMINAIS)
+   • Classificação: Variáveis qualitativas não-ordenadas
+   • Razão: Representam categorias discretas ("Sim" ou "Não") que não possuem
+     ordem natural ou numérica entre elas.
+
+   SIGNIFICADO:
+   Uma variável categórica é aquela que divide os dados em grupos ou categorias.
+   Diferentemente de variáveis numéricas (como temperatura), variáveis
+   categóricas expressam qualidades ou atributos sem valor numérico intrínseco.
+   Não faz sentido fazer operações matemáticas (média, soma) com elas.
+
+2. QUAIS SÃO AS CATEGORIAS POSSÍVEIS?
+
+   PARA 'CHUVA HOJE':
+   • Categorias encontradas: No, Yes
+   • Total de categorias: 2
+   • Interpretação:
+      - 'Yes': Indica que choveu durante o dia
+      - 'No': Indica que não choveu durante o dia
+
+   PARA 'CHUVA AMANHA':
+   • Categorias encontradas: No, Yes
+   • Total de categorias: 2
+   • Interpretação:
+      - 'Yes': Previsão de que vai chover no dia seguinte
+      - 'No': Previsão de que não vai chover no dia seguinte
+
+   NOTA IMPORTANTE:
+   Ambas as variáveis são VARIÁVEIS BINÁRIAS (2 categorias cada), o que as torna
+   um tipo específico de variável categórica. Dados binários são comuns em
+   meteorologia para representar presença/ausência de fenômenos.
+
+================================================================================
+PARTE 2 – FREQUÊNCIA SIMPLES
+--------------------------------------------------------------------------------
+
+1. FREQUÊNCIA DE CADA CATEGORIA
+
+   CHUVA HOJE:
+   ----------------------------------------------------------------------------
+   Categoria            Frequência           Percentual      Representação       
+   ----------------------------------------------------------------------------
+   No                   110319                77.58%        ███████████████     
+   Yes                  31880                 22.42%        ████                
+   ----------------------------------------------------------------------------
+   TOTAL                142199               100.00%        
+
+   CHUVA AMANHA:
+   ----------------------------------------------------------------------------
+   Categoria            Frequência           Percentual      Representação       
+   ----------------------------------------------------------------------------
+   No                   110316                77.58%        ███████████████     
+   Yes                  31877                 22.42%        ████                
+   ----------------------------------------------------------------------------
+   TOTAL                142193               100.00%        
+
+2. EM GERAL, CHOVE MAIS OU NÃO CHOVE NA MAIORIA DOS DIAS?
+
+   PARA 'CHUVA HOJE':
+   • Dias COM chuva: 31,880 dias (22.42%)
+   • Dias SEM chuva: 110,319 dias (77.58%)
+   • Conclusão: NÃO CHOVE na maioria dos dias
+     (77.58% dos dias não têm chuva vs 22.42% têm chuva)
+
+   PARA 'CHUVA AMANHA':
+   • Dias COM previsão de chuva: 31,877 dias (22.42%)
+   • Dias SEM previsão de chuva: 110,316 dias (77.58%)
+   • Conclusão: NÃO CHOVE na maioria dos dias
+     (77.58% sem previsão vs 22.42% com previsão)
+
+================================================================================
+INTERPRETAÇÃO GERAL DOS RESULTADOS
+================================================================================
+
+📊 OBSERVAÇÕES SOBRE A FREQUÊNCIA:
+
+1. PADRÃO GERAL DE PRECIPITAÇÃO:
+   • A maioria dos dias NÃO tem chuva (cerca de 78%)
+   • Apenas 22% dos dias registram chuva
+   • Isso é características de climas com períodos secos bem definidos
+
+2. DISTRIBUIÇÃO EQUILIBRADA:
+   • A proporção é similar entre 'Chuva Hoje' e 'Chuva Amanha'
+   • Diferença mínima: 0.00%
+   • Isso sugere que as distribulções laterais são comparáveis
+
+3. IMPLICAÇÃO PARA A INVESTIGAÇÃO:
+   • Esta análise de frequência simples não responde diretamente se
+     "chover hoje prediz chuva amanhã"
+   • Para isso, precisaremos analisar a RELAÇÃO entre as duas variáveis
+   • Isso será feito através de:
+      - Tabelas de Contingência (Crosstabs)
+      - Probabilidade Condicional
+      - Testes de Associação (Chi-Square)
+
+🔍 PRÓXIMOS PASSOS:
+   Para responder completamente à questão 'Será que chover hoje
+   indica chuva amanhã?', precisamos verificar:
+
+   • Quando chove HOJE, qual é a probabilidade de AMANHÃ chover?
+   • Quando NÃO chove HOJE, qual é a probabilidade de AMANHÃ chover?
+   • Há uma diferença significativa entre essas probabilidades?
+   • Existe uma dependência entre os dois eventos?
+

@@ -1,0 +1,33 @@
+================================================================================
+EXERCICIO 08 - PARTE 1: EXPLORANDO AS VARIAVEIS
+Tema: Sera que chover hoje indica chuva amanha?
+Colunas analisadas: ChuvaHoje e ChuvaAmanha
+================================================================================
+
+1. QUE TIPO DE DADO ESSAS COLUNAS REPRESENTAM?
+
+Resposta:
+- As colunas ChuvaHoje e ChuvaAmanha representam variaveis categoricas nominais.
+- Tambem podem ser classificadas como variaveis binarias (dicotomicas),
+  pois possuem duas categorias principais.
+
+Significado:
+- Sao dados qualitativos, nao numericos.
+- Indicam presenca ou ausencia de chuva, sem ordem entre as categorias.
+
+
+2. QUAIS SAO AS CATEGORIAS POSSIVEIS?
+
+Resposta:
+- No  = nao choveu / nao vai chover
+- Yes = choveu / vai chover
+
+Observacao:
+- Podem existir valores ausentes (NA), que nao sao categoria climatica,
+  e sim falta de informacao no registro.
+
+
+Conclusao da Parte 1:
+As duas colunas sao variaveis categoricas binarias com categorias Yes e No,
+adequadas para analises de frequencia, tabela de contingencia e probabilidade
+condicional para investigar se chover hoje aumenta a chance de chover amanha.

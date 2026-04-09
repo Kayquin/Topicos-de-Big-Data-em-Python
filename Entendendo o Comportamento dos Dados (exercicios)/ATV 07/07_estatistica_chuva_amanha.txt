@@ -1,0 +1,26 @@
+================================================================================
+ESTATISTICA DE CATEGORICAS - EXERCICIO 07
+Variavel analisada: ChuvaAmanha
+================================================================================
+
+1. EM QUANTOS DIAS CHOVEU NO DIA SEGUINTE?
+   Resposta: 31,877 dias com categoria 'Yes'.
+
+2. QUAL CATEGORIA E MAIS COMUM?
+   Resposta: 'No' e a categoria mais frequente.
+   Frequencias -> No: 110,316 | Yes: 31,877
+
+3. APROXIMADAMENTE QUAL PERCENTUAL DOS DIAS TEM CHUVA NO DIA SEGUINTE?
+   Resposta: 22.42% dos dias tem chuva no dia seguinte.
+   (Sem chuva: 77.58%)
+
+4. GRAFICO DE BARRAS (ASCII)
+   Escala: 50 blocos = 100%
+
+   No  | #######################################            |  77.58% (110,316)
+   Yes | ###########                                        |  22.42% (31,877)
+
+INTERPRETACAO
+- A classe 'No' domina a distribuicao, indicando que a maior parte dos dias
+  nao apresenta chuva no dia seguinte.
+- A classe 'Yes' representa uma minoria, em torno de um quinto dos registros.

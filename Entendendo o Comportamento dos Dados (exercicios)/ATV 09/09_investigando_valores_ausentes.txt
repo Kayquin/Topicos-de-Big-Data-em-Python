@@ -1,0 +1,77 @@
+============================================================================================
+EXERCICIO 09 - INVESTIGANDO VALORES AUSENTES NO CLIMA
+============================================================================================
+Total de registros analisados: 145,460
+
+PARTE 1 - DIAGNOSTICO
+--------------------------------------------------------------------------------------------
+1) Quantidade de valores nulos por coluna:
+
+Coluna                      Nulos      % Nulos
+----------------------------------------------
+MinTemp                     1,485        1.02%
+MaxTemp                     1,261        0.87%
+Umidade9                    2,654        1.82%
+Umidade15                   4,507        3.10%
+Pressao9                   15,065       10.36%
+Pressao15                  15,028       10.33%
+DirecaoVento               10,326        7.10%
+DirecaoVento9              10,566        7.26%
+DirecaoVento15              4,228        2.91%
+ChuvaHoje                   3,261        2.24%
+ChuvaAmanha                 3,267        2.25%
+
+2) Variavel com mais e menos ausentes (equivalente a idxmax/idxmin):
+- Mais ausentes: Pressao9 (15,065)
+- Menos ausentes: MaxTemp (1,261)
+
+Pergunta: Existe variavel que pode comprometer mais a analise? Por que?
+- Sim. Pressao9 e a mais critica porque concentra 10.36% de ausencias, o que pode gerar vies, reduzir amostra valida e afetar modelos/estatisticas se nao for tratada.
+
+PARTE 2 - ANALISE
+--------------------------------------------------------------------------------------------
+3) Comparacao de ausencias em pares de variaveis:
+
+Umidade9 vs Umidade15
+- Nulo em ambas: 1,887
+- Nulo so em Umidade9: 767
+- Nulo so em Umidade15: 2,620
+- Interpretacao: A co-ocorrencia de nulos e baixa; as faltas ocorrem mais separadamente.
+
+Pressao9 vs Pressao15
+- Nulo em ambas: 14,804
+- Nulo so em Pressao9: 261
+- Nulo so em Pressao15: 224
+- Interpretacao: A maior parte dos nulos ocorre nos mesmos registros (co-ocorrencia alta).
+
+4) Analise da variavel MinTemp:
+- Mediana (antes do tratamento): 12.00
+- Valores nulos em MinTemp (antes): 1,485
+- A mediana e robusta a outliers e continua representativa mesmo com alguns ausentes, desde que a proporcao de faltantes nao seja extrema.
+
+PARTE 3 - TRATAMENTO
+--------------------------------------------------------------------------------------------
+5) Estrategia escolhida:
+- Numericas: imputacao pela mediana (robusta a valores extremos).
+- Categoricas: imputacao pela moda (categoria mais frequente).
+
+6) Aplicacao nas colunas MinTemp e DirecaoVento:
+- MinTemp nulo -> preenchido com mediana (12.00).
+- DirecaoVento nulo -> preenchido com moda (W).
+
+7) Verificacao apos tratamento:
+- Nulos em MinTemp (depois): 0
+- Nulos em DirecaoVento (depois): 0
+- Mediana de MinTemp (depois): 12.00
+- Resultado: as duas colunas tratadas ficaram sem nulos e a mediana de MinTemp foi preservada.
+
+PARTE 4 - DESAFIO FINAL
+--------------------------------------------------------------------------------------------
+8) Voce confiaria nesse dataset para treinar ML?
+- Sim, o dataset e utilizavel para ML com tratamento padrao de ausentes.
+
+9) O que ainda preocupa?
+- Possivel mecanismo nao aleatorio de ausencia (MNAR), que pode introduzir vies.
+- Necessidade de avaliar sazonalidade e dependencia temporal (serie temporal).
+- Necessidade de validar impacto da imputacao no desempenho do modelo.
+- Balanceamento da variavel alvo de chuva para evitar vies de classe.
